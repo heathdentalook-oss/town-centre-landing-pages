@@ -1,0 +1,184 @@
+/* Town Centre Dental ad pages: the look of the Town Centre staging site (dentalookd11.sg-host.com), read 21 Dec 2026.
+   Navy #003F59 and teal #005677 with gold #D6A928; Poppins 600 headings, Manrope text; pill buttons with navy text on gold;
+   white cards with a 1px #E1E8EA border and 14-18px corners; the second line of a heading in gold, as on the staging site.
+   Only ad-page rules (.lay-ad). Colours live in site.css :root. */
+
+.lay-ad{font-family:var(--sans);color:var(--body)}
+.lay-ad h1,.lay-ad h2{font-family:var(--serif);font-weight:600;letter-spacing:-.01em;line-height:1.15}
+.lay-ad h1{font-size:clamp(34px,4.6cqi,56px)}
+.lay-ad h2{font-size:clamp(28px,3.4cqi,42px);color:var(--navy)}
+.lay-ad h3{font-family:var(--serif);font-weight:600;color:var(--body)}
+.lay-ad h1 em,.lay-ad h2 em{font-style:normal;color:var(--gold-text)}
+.lay-ad .eyebrow{font-family:var(--sans);font-weight:800;letter-spacing:.12em;color:var(--fern)}
+.lay-ad .sec{background:var(--cream)}
+.lay-ad .sec.white{background:#fff}
+
+/* buttons: gold pill with navy text (staging "Request Appointment"), lift on hover */
+.lay-ad .btn{font-family:var(--sans);font-weight:700;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.lay-ad .btn:hover{transform:translateY(-2px);text-decoration:none}
+.lay-ad .btn.go{background:var(--gold);color:var(--navy);box-shadow:0 6px 16px rgba(214,169,40,.28)}
+.lay-ad .btn.go:hover{background:var(--orange-dark);color:var(--navy)}
+.lay-ad .btn.line{color:var(--navy);border-color:var(--navy)}
+.lay-ad .btn.line:hover{background:var(--navy);color:#fff}
+.lay-ad .btn.white{color:var(--navy)}
+.lay-ad .btn.white:hover{background:var(--gold-tint);color:var(--navy)}
+
+/* header: logo left; phone icon in a soft circle, the number, then the gold pill */
+.lay-ad .adhead{box-shadow:0 2px 14px rgba(0,63,89,.07);border-bottom:1px solid var(--line)}
+.lay-ad .adhead .w{padding-block:12px;gap:18px}
+.lay-ad .adhead .brand{display:flex;align-items:center}
+.lay-ad .adhead .logo{height:54px;width:auto;display:block}
+.lay-ad .adhead .tel{font-family:var(--serif);font-weight:600;font-size:17px;color:var(--navy);gap:10px}
+.lay-ad .adhead .tel svg{width:38px;height:38px;padding:9px;border-radius:50%;background:var(--fern-tint);color:var(--fern);flex:none;transition:background .2s,color .2s}
+.lay-ad .adhead .tel:hover svg{background:var(--navy);color:#fff}
+.lay-ad .adhead .tel:hover span{color:var(--fern)}
+@container site (max-width:900px){.lay-ad .adhead .logo{height:46px}}
+@container site (max-width:720px){.lay-ad .adhead .tel svg{width:34px;height:34px;padding:8px}.lay-ad .adhead .w{gap:12px}}
+@container site (max-width:620px){.lay-ad .adhead .logo{height:42px}.lay-ad .adhead .w{padding-block:10px}}
+
+/* hero: deep navy to teal, the face photo clear of the text (right on desktop, on top on phones) */
+.lay-ad .adhero{background:var(--navy)}
+.lay-ad .adhero::after{background:linear-gradient(90deg,rgba(0,63,89,.92),rgba(0,63,89,.74) 55%,rgba(0,63,89,.38))}
+.lay-ad .adhero p{color:#E4EEF2}
+.lay-ad .adhero .eyebrow{color:var(--gold)}
+.lay-ad .adhero h1{color:#fff}
+.lay-ad .adhero h1 em{color:var(--orange-dark)}
+.lay-ad .adhero .ticks li::before{color:var(--gold)}
+@container site (min-width:1000px){
+  .lay-ad .adhero::after{background:linear-gradient(90deg,rgba(0,63,89,.94) 0%,rgba(0,63,89,.8) 45%,rgba(0,63,89,.3) 70%,rgba(0,63,89,.18) 100%)}
+}
+@container site (max-width:999px){
+  .lay-ad .adhero::after{background:linear-gradient(180deg,rgba(0,63,89,0) 0,rgba(0,63,89,0) 160px,var(--navy) 250px)}
+}
+@container site (max-width:620px){
+  .lay-ad .adhero::after{background:linear-gradient(180deg,rgba(0,63,89,0) 0,rgba(0,63,89,0) 120px,var(--navy) 200px)}
+}
+.lay-ad .adhero .status{color:#fff}
+.lay-ad .adhero .status.open::before{background:#3DDC84;box-shadow:0 0 0 3px rgba(255,255,255,.55)}
+
+/* call card and forms: white, 18px corners, a gold top edge */
+.lay-ad .adform{border-radius:18px;border-top:5px solid var(--gold)}
+.lay-ad .adform input,.lay-ad .adform select{border-color:#C5D1D6;border-radius:12px}
+.lay-ad .adform input:focus,.lay-ad .adform select:focus{outline:3px solid rgba(0,86,119,.35);border-color:var(--fern)}
+.lay-ad .adform h2{color:var(--navy)}
+.lay-ad .qz .chip{border-radius:999px}
+.lay-ad .qz input[type=radio]{accent-color:var(--fern)}
+
+/* trust strip */
+.lay-ad .trust b{font-family:var(--serif);font-weight:600;font-size:21px;color:var(--navy)}
+.lay-ad .trust span{color:var(--muted)}
+.lay-ad .trust a:hover b{color:var(--fern)}
+
+/* cards, lists, FAQ: like the staging site's service cards and accordions */
+.lay-ad .card{border-color:var(--line);border-radius:18px;transition:border-color .2s,box-shadow .2s,transform .2s}
+.lay-ad .card .ic{background:var(--fern-tint);color:var(--fern);border-radius:50%}
+.lay-ad .elist li{border-radius:16px;border-color:var(--line);border-left:4px solid var(--gold)}
+.lay-ad .faq details{border-color:var(--line);border-radius:14px;transition:background .2s}
+.lay-ad .faq details[open]{background:var(--fern-tint);border-color:var(--fern-tint)}
+.lay-ad .faq summary{color:var(--navy);align-items:center}
+.lay-ad .faq summary::after{content:"+";width:30px;height:30px;border:2px solid var(--navy);border-radius:50%;display:grid;place-items:center;flex:none;color:var(--navy);font-size:18px;font-weight:700;transition:transform .25s}
+.lay-ad .faq details[open] summary::after{content:"+";transform:rotate(45deg)}
+.lay-ad .faq summary:hover{color:var(--fern)}
+.lay-ad .nsteps li::before{background:var(--navy);color:#fff;font-family:var(--serif)}
+.lay-ad .steps>li{border-radius:18px}
+.lay-ad .cmp thead th{background:var(--navy)}
+.lay-ad .cmp thead th.hl{background:var(--fern)}
+.lay-ad .photo{border-radius:20px}
+.lay-ad .hours th{font-weight:600;color:var(--navy)}
+.lay-ad .hours-note{font-size:14px;color:var(--muted);margin:8px 0 0}
+
+/* closing band: navy with a gold eyebrow (the staging emergency band) */
+.lay-ad .ready{background:var(--navy)}
+.lay-ad .ready h2{color:#fff}
+.lay-ad .ready h2 em{color:var(--orange-dark)}
+.lay-ad .ready .eyebrow{color:var(--gold)}
+.lay-ad .ready p{color:#D7E6EC}
+.lay-ad .ready .mini a.stl b{color:#fff}
+
+/* footer: the white logo straight on the navy */
+.lay-ad .adfoot{background:#002B3D;color:#C9D8DE}
+.lay-ad .adfoot .w{align-items:center}
+.lay-ad .adfoot .flogo{height:46px;width:auto;flex:none}
+.lay-ad .adfoot a:hover{color:var(--gold)}
+
+/* thank-you check mark */
+.lay-ad .tyok{width:80px;height:80px;border-radius:50%;background:var(--fern)}
+.lay-ad .tyok svg{stroke:#fff;width:40px;height:40px}
+
+/* text inside the white form card keeps its dark colours on the navy hero */
+.lay-ad .adhero .adform .fine,.lay-ad .adhero .adform .muted{color:var(--muted)}
+.lay-ad .adhero .adform .fine a{color:var(--fern)}
+.lay-ad .adfoot{border-radius:0}
+
+/* Meta pages on phones: the service and the 2-field form share the first screen, the longer intro moves under the form */
+.lay-ad .mhero .lead-m{display:none}
+@container site (max-width:620px){
+  .lay-ad .mhero .lead-d{display:none}
+  .lay-ad .mhero .lead-m{display:block}
+  .lay-ad .mhero>img{height:150px}
+  .lay-ad .mhero::after{background:linear-gradient(180deg,rgba(0,63,89,0) 0,rgba(0,63,89,0) 90px,var(--navy) 150px)}
+  .lay-ad .mhero .w{padding-block:4px 36px}
+  .lay-ad .mhero h1{font-size:30px}
+  .lay-ad .mhero .adform{padding:20px;gap:10px}
+  .lay-ad .mhero .adform h2{font-size:24px!important}
+}
+@container site (max-width:999px){.lay-ad .adhero>img.face.pm{object-position:var(--pm)!important}}
+.lay-ad .adform,.lay-ad .adform label{min-width:0}.lay-ad .adform input:not([type=radio]):not([type=checkbox]),.lay-ad .adform select{width:100%;min-width:0;max-width:100%}
+
+/* GHL form slot in the hero (Marwan, 21 Dec: the form straight up there, Crossroads pattern). The slot is the white card;
+   the GHL iframe (about 440 x 760) replaces the placeholder form inside it, so the space is kept and nothing moves. */
+.lay-ad .mhero .ghl-slot{grid-area:form;background:#fff;color:var(--navy);border-radius:18px;border-top:5px solid var(--gold);box-shadow:0 20px 50px rgba(0,0,0,.25);width:100%;max-width:440px;justify-self:end;overflow:hidden;scroll-margin-top:96px}
+.lay-ad .ghl-slot>iframe{display:block;width:100%;min-height:760px;border:0}
+.lay-ad .mhero .ghl-slot .adform{background:none;box-shadow:none;border:0;border-radius:0;margin:0;padding:26px 24px 24px;gap:12px}
+.lay-ad .ghl-slot .adform h2{font-size:25px!important;line-height:1.15;margin:0}
+.lay-ad .ghl-slot .adform .muted{font-size:15px;margin:0 0 4px}
+.lay-ad .ghl-slot .adform label{font-size:14.5px}
+.lay-ad .ghl-slot .adform input:not([type=radio]):not([type=checkbox]),.lay-ad .ghl-slot .adform select{background:#F2F5F7;border-color:#DDE5E8;min-height:48px;padding:10px 14px}
+.lay-ad .ghl-slot .adform input:focus,.lay-ad .ghl-slot .adform select:focus{background:#fff}
+.lay-ad .ghl-slot .req{color:#B3261E}
+.lay-ad .ghl-slot .adform .btn.go{width:100%;min-height:54px}
+.lay-ad .hstat{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:15px;margin:0;color:#E4EEF2}
+.lay-ad .hstat a{color:inherit;text-decoration:none}.lay-ad .hstat a:hover{text-decoration:underline}
+.lay-ad .hstat .status{font-weight:700}.lay-ad .hstat .dot{opacity:.6}
+.lay-ad .mhero .copy .gcta{margin-top:4px}
+@container site (min-width:1000px){
+  .lay-ad .mhero .w{grid-template-columns:minmax(0,1fr) 440px;gap:20px 56px;padding-top:40px}
+  .lay-ad .adhero>img.face{height:300px}
+  .lay-ad .mhero .ghl-slot{margin-top:190px;min-height:760px}
+}
+@container site (max-width:999px){.lay-ad .mhero .ghl-slot{justify-self:stretch;max-width:560px}}
+@container site (max-width:620px){.lay-ad .mhero .ghl-slot{max-width:none}.lay-ad .mhero .ghl-slot .adform{padding:20px 18px}}
+.lay-ad .ghl-slot .adform{gap:10px}.lay-ad .ghl-slot .adform label{gap:4px}
+.lay-ad .ghl-slot .adform input:not([type=radio]):not([type=checkbox]),.lay-ad .ghl-slot .adform select{min-height:46px}
+/* phones: the bottom Call bar never covers a form field or the submit button when the page scrolls to it */
+.lay-ad .ghl-slot input,.lay-ad .ghl-slot select,.lay-ad .ghl-slot button{scroll-margin-bottom:96px}
+
+/* Hero (Marwan and Heath, 21 Dec). The form card starts at the top of the hero and hugs its form (a GHL embed sets its
+   own height). Wide screens: the photo is an unframed layer in its own column between the text and the card, faded on
+   every side into the navy, so the face is never under text or the card and the photo adds no height.
+   1000-1199 px: the tablet layout (photo on top fading into the navy, headline, form). */
+.lay-ad .mhero .ghl-slot{min-height:0!important;align-self:start}
+.lay-ad .ghl-slot>iframe{min-height:0}
+.lay-ad .mhero .hpic{display:none}
+@container site (max-width:1199px){.lay-ad .mhero .ghl-slot{max-width:none;justify-self:stretch}}
+@container site (min-width:1000px) and (max-width:1199px){
+  .lay-ad .adhero.mhero>img.face{position:relative;inset:auto;display:block;width:100%;height:300px;object-fit:cover;-webkit-mask-image:none;mask-image:none;object-position:var(--pm)!important}
+  .lay-ad .adhero.mhero::after{background:linear-gradient(180deg,rgba(0,63,89,0) 0,rgba(0,63,89,0) 190px,var(--navy) 300px)}
+  .lay-ad .mhero .w{grid-template-columns:minmax(0,1fr);grid-template-areas:"copy" "form" "more";padding-top:4px;align-items:start}
+  .lay-ad .mhero .ghl-slot{margin-top:0}
+}
+@container site (min-width:1200px){
+  .lay-ad .adhero.mhero>img.face{display:none}
+  .lay-ad .adhero.mhero::after{background:none}
+  .lay-ad .mhero .w{grid-template-columns:minmax(0,1fr) clamp(220px,18cqi,260px) 440px;grid-template-areas:"copy pic form" "more pic form";grid-template-rows:auto 1fr;column-gap:24px;align-items:start;padding-block:48px 56px}
+  .lay-ad .mhero .copy,.lay-ad .mhero .more,.lay-ad .mhero .ghl-slot{position:relative;z-index:1}
+  .lay-ad .mhero .ghl-slot{margin-top:0}
+  .lay-ad .google-hero .more{display:flex}
+  .lay-ad .mhero .more .lead-m{display:none}
+  .lay-ad .mhero .hpic{display:block;grid-area:pic;position:relative;z-index:0;align-self:stretch;height:auto;contain:size;width:calc(100% + 260px);max-width:none;margin:-48px -100px -56px -160px;object-fit:cover;border-radius:0;box-shadow:none;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 42%,#000 78%,transparent 100%),linear-gradient(180deg,transparent 0,#000 16%,#000 80%,transparent 100%);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,transparent 0,#000 42%,#000 78%,transparent 100%),linear-gradient(180deg,transparent 0,#000 16%,#000 80%,transparent 100%);mask-composite:intersect}
+  .lay-ad .mhero .ticks li,.lay-ad .mhero .hstat,.lay-ad .mhero .proof,.lay-ad .mhero .lead{text-shadow:0 1px 3px rgba(0,30,45,.6)}
+}
+/* wide screens: ad pages use a wider page (1320 px) so the photo column fits between the text and the card; every band lines up with it */
+@container site (min-width:1200px){.lay-ad .w{max-width:1320px}}
